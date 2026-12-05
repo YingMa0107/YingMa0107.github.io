@@ -109,7 +109,7 @@ I'm very fortunate to work with several amazing students to whom I serve as thei
        style="width:180px;height:180px;object-fit:cover;object-position:center;margin-right:20px;background:white;">
   <div>
     <p style="margin:0;"><strong>Junbong Jang</strong><br>
-    PhD Rotation Student, Computational Biology, Brown University (09/2026 – Present)</p>
+    1st year PhD Rotation Student, Computational Biology, Brown University (09/2026 – Present)</p>
   </div>
 </div>
 
