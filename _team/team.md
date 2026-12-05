@@ -122,17 +122,6 @@ I'm very fortunate to work with several amazing students to whom I serve as thei
   </div>
 </div>
 
-
-<div style="display:flex;align-items:center;margin:18px 0;">
-  <img src="/assets/images/team/Portrait.png" alt="Jing Fu profile placeholder"
-       style="width:180px;height:180px;object-fit:cover;object-position:center;margin-right:20px;background:white;">
-  <div>
-    <p style="margin:0;"><strong>Jing Fu</strong><br>
-    PhD Student, Biostatistics, Brown University (09/2025 – Present), co-advised with Prof. Christopher Schmid<br>
-    <span style="color:#777;font-size:0.9em;">Previously a master's student in the Ma Lab (2023–2025)</span></p>
-  </div>
-</div>
-
 <!-- Master's Students -->
 
 <div style="display:flex;align-items:center;margin:18px 0;">
