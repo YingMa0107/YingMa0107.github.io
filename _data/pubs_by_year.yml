@@ -3,8 +3,8 @@
     - cite: >-
         Yu Zhu, Ritambhara Singh, **Ying Ma**# (2026).
         "NovAST: A Deep Learning Framework for Automated Label Transfer and Novel Cell Type Discovery in Spatial Transcriptomics."
-        Accepted in Principle at **Nature Communications**
-        [Link]
+        Accepted at **Nature Communications**
+        ***preprint***. [Link](https://www.biorxiv.org/content/10.64898/2026.11.18.767106v1)
     - cite: >-
         Andrew Yang\*, Chichun Tan\*, **Ying Ma**# (2026).
         "Interpretable and scalable spatial gene set activity analysis with GESSO uncovers functional tissue architecture."
@@ -18,13 +18,13 @@
     - cite: >-
         Jonathan Xu, Andrew Yang, Chichun Tan, Ruohan Wang, **Ying Ma**# (2026).
         "stRBench: Benchmarking Large Language Models for R-Based Spatial Transcriptomics Data Analysis."
-        Accepted at **BIBM AgIA4BioHealth workshop 2026**
+        **AgIA4BioHealth Workshop**, 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM).
         [Link]
     - cite: >-
         Ruohan Wang\*, Yu Zhu\*, Zixiao Gao, **Ying Ma**# (2026).
         "CrossHONA: Cross-species HOmologous and Non-homologous gene-aware framework for transcriptomics integration and Annotation."
-        **STAI-X 2026, Paper Award**
-        [Link](https://statsupai.org/STAIX2026/awards.html)
+        **Proceedings of the First Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration, PMLR 335:624-635, 2026**
+        [Link](https://proceedings.mlr.press/v335/wang26c.html)
     - cite: >-
         Zizhao Xie, Yanghong Guo, Qiwei Li#, **Ying Ma**# (2026).
         "Spatial Gene Set Enrichment Analysis with Applications to Spatially Resolved Transcriptomic Data."
@@ -45,6 +45,11 @@
         "Tool-wielding language-model-based agent offers conversational exploration of clinical tabular data."
         **npj Artificial Intelligence**
         [Link](https://www.nature.com/articles/s44387-025-00070-2)
+    - cite: >-
+        Huimin Li; Bencong Zhu; Xi Jiang; **Ying Ma**; Lin Xu; Qiwei Li (2025).
+        “A Bayesian Integrative Model of Single-Cell and Spatially Resolved Transcriptomics Data.”
+        ***Statistics in Medicine***. [Link](https://onlinelibrary.wiley.com/doi/10.1002/sim.70822?af=R)
+
 
 - year: 2025
   items:
